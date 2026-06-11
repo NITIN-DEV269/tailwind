@@ -23,7 +23,7 @@ function App() {
                 stroke-linecap="round"
               ></path>
             </svg>
-            <p class="text-xs font-semibold">Success - Everything went smoothly!</p>
+            <p class="text-xs font-semibold">Success - It's Good to Go!!</p>
           </div>
           <div className='flex item-center bg-blue-500 py-3 px-4 rounded-lg border-l-4 border dark:border-blue-600 transition duration-300 ease-in-out hover:bg-blue-200 dark:hover:bg-blue-600 transform hover:scale-105'>
             <svg
